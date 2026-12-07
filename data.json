@@ -3,13 +3,13 @@
     "id": "2330",
     "name": "2330",
     "category": "手動注入",
-    "lastUpdated": "2026-12-06 17:41",
+    "lastUpdated": "2026-12-07 22:33",
     "ai_model": "N/A",
     "memo": "",
     "basicInfo": {
-      "price": "2260.00",
-      "change": "-55.10",
-      "changePercent": "-2.38%"
+      "price": "2140.00",
+      "change": "-120.01",
+      "changePercent": "-5.31%"
     },
     "industry": {},
     "news_events": {
@@ -21,7 +21,7 @@
       "revenue_trend": [],
       "valuation": {
         "pe_status": "-",
-        "pb": "8.374962",
+        "pb": "7.930273",
         "roe": "-",
         "pe_river_data": {
           "dates": [
@@ -50,7 +50,7 @@
             2480.0,
             2370.0,
             2280.0,
-            2260.0
+            2140.0
           ],
           "pe20": [],
           "pe16": [],
@@ -67,13 +67,13 @@
     "id": "2317",
     "name": "2317",
     "category": "手動注入",
-    "lastUpdated": "2026-12-06 17:41",
+    "lastUpdated": "2026-12-07 22:33",
     "ai_model": "N/A",
     "memo": "",
     "basicInfo": {
-      "price": "223.00",
-      "change": "-4.99",
-      "changePercent": "-2.19%"
+      "price": "214.00",
+      "change": "-9.01",
+      "changePercent": "-4.04%"
     },
     "industry": {},
     "news_events": {
@@ -85,7 +85,7 @@
       "revenue_trend": [],
       "valuation": {
         "pe_status": "-",
-        "pb": "1.5853606",
+        "pb": "1.5213774",
         "roe": "-",
         "pe_river_data": {
           "dates": [
@@ -114,7 +114,7 @@
             251.5,
             245.5,
             227.5,
-            223.0
+            214.0
           ],
           "pe20": [],
           "pe16": [],
