@@ -3,13 +3,13 @@
     "id": "2330",
     "name": "2330",
     "category": "手動注入",
-    "lastUpdated": "2026-12-07 22:33",
+    "lastUpdated": "2026-12-08 21:11",
     "ai_model": "N/A",
     "memo": "",
     "basicInfo": {
-      "price": "2140.00",
-      "change": "-120.01",
-      "changePercent": "-5.31%"
+      "price": "nan",
+      "change": "+nan",
+      "changePercent": "+nan%"
     },
     "industry": {},
     "news_events": {
@@ -21,7 +21,7 @@
       "revenue_trend": [],
       "valuation": {
         "pe_status": "-",
-        "pb": "7.930273",
+        "pb": "7.8932157",
         "roe": "-",
         "pe_river_data": {
           "dates": [
@@ -67,13 +67,13 @@
     "id": "2317",
     "name": "2317",
     "category": "手動注入",
-    "lastUpdated": "2026-12-07 22:33",
+    "lastUpdated": "2026-12-08 21:11",
     "ai_model": "N/A",
     "memo": "",
     "basicInfo": {
-      "price": "214.00",
-      "change": "-9.01",
-      "changePercent": "-4.04%"
+      "price": "nan",
+      "change": "+nan",
+      "changePercent": "+nan%"
     },
     "industry": {},
     "news_events": {
@@ -85,7 +85,7 @@
       "revenue_trend": [],
       "valuation": {
         "pe_status": "-",
-        "pb": "1.5213774",
+        "pb": "1.5427052",
         "roe": "-",
         "pe_river_data": {
           "dates": [
