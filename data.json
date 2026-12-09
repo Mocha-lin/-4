@@ -3,13 +3,13 @@
     "id": "2330",
     "name": "2330",
     "category": "手動注入",
-    "lastUpdated": "2026-12-08 21:11",
+    "lastUpdated": "2026-12-09 23:55",
     "ai_model": "N/A",
     "memo": "",
     "basicInfo": {
-      "price": "nan",
-      "change": "+nan",
-      "changePercent": "+nan%"
+      "price": "2113.00",
+      "change": "-9.98",
+      "changePercent": "-0.47%"
     },
     "industry": {},
     "news_events": {
@@ -21,7 +21,7 @@
       "revenue_trend": [],
       "valuation": {
         "pe_status": "-",
-        "pb": "7.8932157",
+        "pb": "7.8561583",
         "roe": "-",
         "pe_river_data": {
           "dates": [
@@ -39,18 +39,18 @@
             "2026-12"
           ],
           "price": [
-            1759.34,
-            1977.4,
-            1750.17,
-            2123.07,
-            2341.84,
-            2402.93,
-            2417.88,
-            2397.94,
-            2480.0,
-            2370.0,
-            2280.0,
-            2140.0
+            1753.53,
+            1970.87,
+            1744.39,
+            2116.06,
+            2334.11,
+            2394.99,
+            2409.9,
+            2390.02,
+            2471.81,
+            2362.17,
+            2272.47,
+            2113.0
           ],
           "pe20": [],
           "pe16": [],
@@ -67,13 +67,13 @@
     "id": "2317",
     "name": "2317",
     "category": "手動注入",
-    "lastUpdated": "2026-12-08 21:11",
+    "lastUpdated": "2026-12-09 23:55",
     "ai_model": "N/A",
     "memo": "",
     "basicInfo": {
-      "price": "nan",
-      "change": "+nan",
-      "changePercent": "+nan%"
+      "price": "215.50",
+      "change": "-1.50",
+      "changePercent": "-0.69%"
     },
     "industry": {},
     "news_events": {
@@ -85,7 +85,7 @@
       "revenue_trend": [],
       "valuation": {
         "pe_status": "-",
-        "pb": "1.5427052",
+        "pb": "1.5320413",
         "roe": "-",
         "pe_river_data": {
           "dates": [
@@ -114,7 +114,7 @@
             251.5,
             245.5,
             227.5,
-            214.0
+            215.5
           ],
           "pe20": [],
           "pe16": [],
